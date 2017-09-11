@@ -1,1 +1,1 @@
-[Contact the FTL](mailto:ftladmin@vaftl.us "Contact the VA Future Technology Laboratory") | [FTL Website](https://vaftl.us "VA Future Technology Laboratory Website") | [FTL Staff](https://github.comp/vhainnovations/ftl/wiki/staff "VA Future Technology Laboratory Staff Directory")
+[Contact the FTL](mailto:ftladmin@vaftl.us "Contact the VA Future Technology Laboratory") | [FTL Website](https://vaftl.us "VA Future Technology Laboratory Website") | [FTL Staff](https://github.com/VHAINNOVATIONS/FTL/wiki/Staff "VA Future Technology Laboratory Staff Directory")
